@@ -1,18 +1,18 @@
 # Site settings
-title: "Paper Jekyll Theme"
+title: "Jaeh's Blog"
 description: > 
-  Write a description of your website here.
+  안녕하세요! 제 개인 블로그입니다.
 
-author: Johnny Appleseed
-email: johnny@appleseed.com
-twitter_username: _HairForceOne
-github_username: mkchoi212
+author: Jaeh
+email: your-email@example.com
+twitter_username: 
+github_username: your-github-username
 
-baseurl: "/paper-jekyll-theme" # the subpath of your site, e.g. /blog
-url: "https://deadbeef.me" # the base hostname & protocol for your site
+baseurl: "" # Vercel 배포 시 비워둡니다
+url: "" # Vercel이 자동으로 설정합니다 (또는 커스텀 도메인 입력)
 
-google_analytics_id: UA-1111111111-1
-disqus_id:
+google_analytics_id: # 구글 애널리틱스 ID (선택사항)
+disqus_id: # Disqus ID (댓글 기능, 선택사항)
 
 # Build settings
 include: [_pages]

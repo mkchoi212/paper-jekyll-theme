@@ -1,0 +1,18 @@
+# Vercel에서 무시할 파일들
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.DS_Store
+.bundle
+vendor/
+node_modules/
+.git/
+.gitignore
+README.md
+DEPLOY.md
+VERCEL_DEPLOY.md
+QUICK_START.md
+Rakefile
+.travis.yml
+
